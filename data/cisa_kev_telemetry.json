@@ -1,12 +1,12 @@
 {
-  "last_sync_utc": "2026-11-30T07:30:36.210Z",
-  "total_cves_tracked": 1808,
+  "last_sync_utc": "2026-12-01T07:30:16.858Z",
+  "total_cves_tracked": 1810,
   "source": "CISA Known Exploited Vulnerabilities (KEV) Catalog",
   "pipeline_status": "OPERATIONAL",
-  "signature": "SHA256:QAeCfF9mJhGAjKuiHRoodOv1235VigRQok3ZQ9BM8bI=",
+  "signature": "SHA256:vfotC42RH83bEKCB/RGNK5QemhaDUcQlrvlc4E/KRi4=",
   "telemetry": {
-    "critical_severity_count": 488,
-    "ransomware_linked_count": 312,
-    "latest_catalog_update": "2026-11-30"
+    "critical_severity_count": 489,
+    "ransomware_linked_count": 313,
+    "latest_catalog_update": "2026-12-01"
   }
 }
