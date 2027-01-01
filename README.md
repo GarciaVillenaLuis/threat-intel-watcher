@@ -1,4 +1,4 @@
-# Threat Intel Watcher — KEV + EPSS prioritisation
+# Threat Intel Watcher: KEV + EPSS prioritisation
 
 [![CI](https://github.com/GarciaVillenaLuis/threat-intel-watcher/actions/workflows/ci.yml/badge.svg)](https://github.com/GarciaVillenaLuis/threat-intel-watcher/actions/workflows/ci.yml) [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
@@ -32,7 +32,7 @@ python3 epss.py CVE-2024-3400 CVE-2023-44487
   (critical / high / medium / low) derived only from those two public signals.
 - Standard library only. Tests run in CI on every push.
 
-## Limitations — read before relying on it
+## Limitations: read before relying on it
 
 - Batch CLI, not a real-time feed: it reports the catalogue as published by CISA
   and scores as published by FIRST, at the moment you run it.
@@ -42,7 +42,7 @@ python3 epss.py CVE-2024-3400 CVE-2023-44487
 
 ## Author
 
-**Luis García Villena** — Security Transformation Analyst at Accenture, focused on
+**Luis García Villena**, Security Transformation Analyst at Accenture, focused on
 cybersecurity GRC and transformation (ISO 27001, NIST CSF 2.0, DORA, IAM,
 third-party risk and cloud security). [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
